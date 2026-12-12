@@ -1,5 +1,93 @@
 # MC-RAdamW
 
+## Project Setup Guide
+
+This repository contains the **MC-RAdamW** project.
+
+Follow the instructions below to clone the repository, create a Python virtual environment, install the required dependencies, and prepare the project for execution.
+
+### 1. Clone the Repository
+
+Open PowerShell or Git Bash and run:
+
+```bash
+git clone https://github.com/Umair-Ali-804/MC-RAdamW.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd MC-RAdamW
+```
+
+### 2. Create a Virtual Environment
+
+Create a Python virtual environment named `mc-radamw`:
+
+```bash
+python -m venv mc-radamw
+```
+
+This creates an isolated Python environment for the project so its dependencies do not interfere with other Python projects.
+
+### 3. Activate the Virtual Environment
+
+**For Windows PowerShell:**
+
+```powershell
+.\mc-radamw\Scripts\Activate.ps1
+```
+
+**For Windows Git Bash:**
+
+```bash
+source mc-radamw/Scripts/activate
+```
+
+After activation, you should see `(mc-radamw)` at the beginning of your terminal prompt.
+
+If PowerShell blocks activation, run:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+Then activate the environment again.
+
+### 4. Upgrade pip
+
+Upgrade pip to the latest version:
+
+```bash
+python -m pip install --upgrade pip
+```
+
+### 5. Install Dependencies
+
+Install all required Python packages from `requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+```
+
+This command automatically installs the dependencies specified in the requirements file.
+
+### 6. Verify Installation
+
+Check the installed packages:
+
+```bash
+pip list
+```
+
+Check your Python version:
+
+```bash
+python --version
+```
+
+
+
 ## Project Structure
 
 ```
